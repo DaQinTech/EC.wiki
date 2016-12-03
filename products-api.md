@@ -81,16 +81,18 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
 参数：
 ```
 {
-    "uuid": null,
-    "name": "小米5555",
-    "description": "屌丝神器",
-    "detail": "商品详情",
-    "stock": 100,
-    "price": 1999,
-    "real_price": 999.12,
-    "status": 0,
-    "property": null,
-    "remark": null
+    "product": {
+        "uuid": null,
+        "name": "iphone8",
+        "description": "屌丝神器",
+        "detail": "商品详情",
+        "stock": 100,
+        "price": 1999,
+        "real_price": 999.12,
+        "status": 0,
+        "property": null,
+        "remark": null
+    }
 }
 ```
 响应：
