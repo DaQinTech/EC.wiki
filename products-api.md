@@ -1,7 +1,7 @@
-# stores api
+# products api
 ## 查询所有商家
 ```
-GET /api/v1/accounts/:account_id/stores
+GET /api/v1/accounts/:account_id/stores/:store_id/products
 ```
 参数：
 ```
@@ -32,7 +32,7 @@ GET /api/v1/accounts/:account_id/stores
 ***
 ## 查询单个账户
 ```
-GET /api/v1/accounts/:account_id/stores/:id
+GET /api/v1/accounts/:account_id/stores/:store_id/products/:id
 ```
 参数：
 ```
@@ -62,7 +62,7 @@ id: account id
 
 ## 创建账户
 ```
-POST /api/v1/accounts/:account_id/stores
+POST /api/v1/accounts/:account_id/stores/:store_id/products
 ```
 参数：
 ```
@@ -101,7 +101,7 @@ POST /api/v1/accounts/:account_id/stores
 
 ## 修改账户
 ```
-PUT /api/v1/accounts/:account_id/stores/:id
+PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
 ```
 参数：
 ```
@@ -140,7 +140,7 @@ PUT /api/v1/accounts/:account_id/stores/:id
 
 ## 删除账户
 ```
-DELETE /api/v1/accounts/:account_id/stores/:id
+DELETE /api/v1/accounts/:account_id/stores/:store_id/products/:id
 ```
 参数：
 ```
