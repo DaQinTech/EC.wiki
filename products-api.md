@@ -15,15 +15,22 @@ GET /api/v1/accounts/:account_id/stores/:store_id/products
   "data": [
     {
       "id": 1,
-      "account_id": null,
-      "name": "环球捕手",
-      "description": "微商城",
+      "uuid": null,
+      "store_id": null,
+      "name": "小米4",
+      "description": "屌丝神器",
+      "detail": "商品详情",
+      "stock": 100,
+      "price": 1999,
+      "real_price": 999.12,
+      "status": 0,
       "property": null,
-      "address": "西安高新",
-      "mobile_number": "18112345678",
+      "is_deleted": null,
       "remark": null,
+      "deleted_at": null,
       "created_at": "2016-12-01T10:41:42.000Z",
-      "updated_at": "2016-12-03T06:21:26.000Z"
+      "updated_at": "2016-12-01T10:41:42.000Z",
+      "category_id": null
     }
   ]
 }
@@ -45,15 +52,22 @@ id: account id
   "message": "successful",
   "data": {
     "id": 1,
-    "account_id": null,
-    "name": "环球捕手",
-    "description": "微商城",
+    "uuid": null,
+    "store_id": null,
+    "name": "小米4",
+    "description": "屌丝神器",
+    "detail": "商品详情",
+    "stock": 100,
+    "price": 1999,
+    "real_price": 999.12,
+    "status": 0,
     "property": null,
-    "address": "西安高新",
-    "mobile_number": "18112345678",
+    "is_deleted": null,
     "remark": null,
+    "deleted_at": null,
     "created_at": "2016-12-01T10:41:42.000Z",
-    "updated_at": "2016-12-03T06:21:26.000Z"
+    "updated_at": "2016-12-01T10:41:42.000Z",
+    "category_id": null
   }
 }
 ```
@@ -67,14 +81,16 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
 参数：
 ```
 {
-    "store": {
-        "name": "环球捕手",
-        "description": "网购平台",
-        "property": 1,
-        "address": "西安",
-        "mobile_number": "xxx",
-        "remark": "备注"
-    }
+    "uuid": null,
+    "name": "小米5555",
+    "description": "屌丝神器",
+    "detail": "商品详情",
+    "stock": 100,
+    "price": 1999,
+    "real_price": 999.12,
+    "status": 0,
+    "property": null,
+    "remark": null
 }
 ```
 响应：
@@ -84,15 +100,22 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
   "message": "successful",
   "data": {
     "id": 2,
-    "account_id": 1,
-    "name": "环球捕手",
-    "description": "网购平台",
-    "property": 1,
-    "address": "西安",
-    "mobile_number": "xxx",
-    "remark": "备注",
-    "created_at": "2016-12-03T06:21:26.000Z",
-    "updated_at": "2016-12-03T06:21:26.000Z"
+    "uuid": null,
+    "store_id": null,
+    "name": "小米5555",
+    "description": "屌丝神器",
+    "detail": "商品详情",
+    "stock": 100,
+    "price": 1999,
+    "real_price": 999.12,
+    "status": 0,
+    "property": null,
+    "is_deleted": null,
+    "remark": null,
+    "deleted_at": null,
+    "created_at": "2016-12-03T08:09:17.000Z",
+    "updated_at": "2016-12-03T08:09:17.000Z",
+    "category_id": null
   }
 }
 ```
