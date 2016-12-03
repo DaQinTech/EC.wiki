@@ -83,7 +83,7 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
 {
     "product": {
         "uuid": null,
-        "name": "iphone8",
+        "name": "小米5555",
         "description": "屌丝神器",
         "detail": "商品详情",
         "stock": 100,
@@ -91,7 +91,17 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
         "real_price": 999.12,
         "status": 0,
         "property": null,
-        "remark": null
+        "remark": null,
+        "details": [
+            {
+                "detail_item": "品牌",
+                "content": "小米"
+            },
+            {
+                "detail_item": "尺寸",
+                "content": "5寸"
+            }
+        ]
     }
 }
 ```
