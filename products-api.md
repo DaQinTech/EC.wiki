@@ -94,11 +94,11 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
         "remark": null,
         "details": [
             {
-                "detail_item": "品牌",
+                "detail_item_id": 1,
                 "content": "小米"
             },
             {
-                "detail_item": "尺寸",
+                "detail_item_id": 2,
                 "content": "5寸"
             }
         ]
