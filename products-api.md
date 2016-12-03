@@ -128,16 +128,18 @@ PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
 ```
 参数：
 ```
-{
-    "store": {
-        "name": "环球捕手1",
-        "description": "网购平台",
-        "property": 1,
-        "address": "西安",
-        "mobile_number": "xxx",
-        "remark": "备注"
-    }
-}
+ {
+      "uuid": null,
+      "name": "小米666",
+      "description": "屌丝神器",
+      "detail": "商品详情",
+      "stock": 100,
+      "price": 1999,
+      "real_price": 999.12,
+      "status": 0,
+      "property": null,
+      "remark": null
+ }
 ```
 响应：
 ```
@@ -145,16 +147,23 @@ PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 2,
-    "name": "环球捕手1",
-    "description": "网购平台",
-    "property": 1,
-    "address": "西安",
-    "mobile_number": "xxx",
-    "remark": "备注",
-    "account_id": 1,
-    "created_at": "2016-12-03T06:21:26.000Z",
-    "updated_at": "2016-12-03T06:36:55.000Z"
+    "id": 1,
+    "name": "小米666",
+    "description": "屌丝神器",
+    "detail": "商品详情",
+    "stock": 100,
+    "price": 1999,
+    "real_price": 999.12,
+    "status": 0,
+    "property": null,
+    "remark": null,
+    "uuid": null,
+    "store_id": null,
+    "is_deleted": null,
+    "deleted_at": null,
+    "created_at": "2016-12-01T10:41:42.000Z",
+    "updated_at": "2016-12-03T08:11:27.000Z",
+    "category_id": null
   }
 }
 ```
