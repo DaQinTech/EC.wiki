@@ -1,7 +1,7 @@
 # pictures api
 ## 查询所有订单
 ```
-GET /api/v1/orders
+GET /api/v1/pictures
 ```
 参数：
 ```
@@ -95,24 +95,17 @@ id: account id
 
 ## 创建订单
 ```
-POST /api/v1/orders
+POST /api/v1/pictures
 ```
 参数：
 ```
 {
-    "order": {
-        "unit_price": "4.5",
-        "amount": "12",
-        "status": "0",
-        "total_price": "",
-        "estimate": "",
-        "remark": ""
+    "picture": {
+        "name": "xxx",
+        "url": "xxx"
     },
-    "product_id": 1,
-    "buyer_id": 1,
-    "buyer_type": "Customer",
-    "seller_id": 1,
-    "seller_type": "Store"
+    "owner_id": 1,
+    "owner_type": "Product"
 }
 ```
 响应：
