@@ -48,27 +48,42 @@ id: account id
 响应：
 ```
 {
-  "code": 0,
-  "message": "successful",
-  "data": {
-    "id": 1,
-    "uuid": null,
-    "store_id": null,
-    "name": "小米4",
-    "description": "屌丝神器",
-    "detail": "商品详情",
-    "stock": 100,
-    "price": 1999,
-    "real_price": 999.12,
-    "status": 0,
-    "property": null,
-    "is_deleted": null,
-    "remark": null,
-    "deleted_at": null,
-    "created_at": "2016-12-01T10:41:42.000Z",
-    "updated_at": "2016-12-01T10:41:42.000Z",
-    "category_id": null
-  }
+    "code": 0,
+    "message": "successful",
+    "data": {
+        "id": 17,
+        "uuid": null,
+        "store_id": null,
+        "name": "美国嘎啦果",
+        "description": "果皮光泽鲜艳  浓甜芳香",
+        "detail": "进口嘎啦果4斤装",
+        "stock": 841,
+        "price": 89,
+        "real_price": 89,
+        "status": 0,
+        "property": 0,
+        "is_deleted": null,
+        "remark": "苹果",
+        "deleted_at": null,
+        "created_at": "2016-12-04T07:55:56.000Z",
+        "updated_at": "2016-12-04T07:55:56.000Z",
+        "category_id": 8,
+        "cagetory": "鲜果系",
+        "pictures": [
+            {
+                "id": 1,
+                "name": "img1.png",
+                "url": "/images/huanqiubushou/products/apple/img1.png",
+                "imageable_id": 17,
+                "imageable_type": "Product",
+                "remark": null,
+                "is_deleted": null,
+                "deleted_at": null,
+                "created_at": "2016-12-04T08:07:40.000Z",
+                "updated_at": "2016-12-04T08:07:40.000Z"
+            }
+        ]
+    }
 }
 ```
 
