@@ -101,7 +101,8 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
                 "detail_item_id": 2,
                 "content": "5寸"
             }
-        ]
+        ],
+        "category_id": 1
     }
 }
 ```
