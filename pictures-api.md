@@ -114,23 +114,16 @@ POST /api/v1/pictures
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 3,
-    "uuid": null,
-    "product_id": 2,
-    "unit_price": 4.5,
-    "amount": 12,
-    "status": 0,
-    "total_price": null,
-    "buyer_id": 1,
-    "buyer_type": "Store",
-    "seller_id": 4,
-    "seller_type": "Customer",
-    "estimate": null,
-    "remark": "",
+    "id": 1,
+    "name": "img1.png",
+    "url": "/images/huanqiubushou/products/apple/img1.png",
+    "imageable_id": 17,
+    "imageable_type": "Product",
+    "remark": null,
     "is_deleted": null,
     "deleted_at": null,
-    "created_at": "2016-12-04T04:11:09.000Z",
-    "updated_at": "2016-12-04T04:11:09.000Z"
+    "created_at": "2016-12-04T08:07:40.000Z",
+    "updated_at": "2016-12-04T08:07:40.000Z"
   }
 }
 ```
