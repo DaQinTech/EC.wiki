@@ -1,7 +1,7 @@
-# products api
-## 查询所有商家
+# orders api
+## 查询指定商家的所有订单
 ```
-GET /api/v1/accounts/:account_id/stores/:store_id/products
+GET /api/v1/accounts/:account_id/stores/:store_id/orders
 ```
 参数：
 ```
@@ -37,9 +37,9 @@ GET /api/v1/accounts/:account_id/stores/:store_id/products
 ```
 
 ***
-## 查询单个账户
+## 查询指定商家的单个订单
 ```
-GET /api/v1/accounts/:account_id/stores/:store_id/products/:id
+GET /api/v1/accounts/:account_id/stores/:store_id/orders/:id
 ```
 参数：
 ```
@@ -74,9 +74,9 @@ id: account id
 
 ***
 
-## 创建账户
+## 创建指定商家的订单
 ```
-POST /api/v1/accounts/:account_id/stores/:store_id/products
+POST /api/v1/accounts/:account_id/stores/:store_id/orders
 ```
 参数：
 ```
@@ -134,9 +134,9 @@ POST /api/v1/accounts/:account_id/stores/:store_id/products
 
 ***
 
-## 修改账户
+## 修改指定商家的订单
 ```
-PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
+PUT /api/v1/accounts/:account_id/stores/:store_id/orders/:id
 ```
 参数：
 ```
@@ -182,9 +182,9 @@ PUT /api/v1/accounts/:account_id/stores/:store_id/products/:id
 
 ***
 
-## 删除账户
+## 删除指定商家的订单
 ```
-DELETE /api/v1/accounts/:account_id/stores/:store_id/products/:id
+DELETE /api/v1/accounts/:account_id/stores/:store_id/orders/:id
 ```
 参数：
 ```
