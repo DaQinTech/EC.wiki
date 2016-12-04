@@ -1,4 +1,42 @@
 # products api
+
+## 按照分类查询商品信息
+```
+GET /api/v1/accounts/:account_id/stores/:store_id/products?category=all&limit=10
+```
+参数：
+```
+无
+```
+响应：
+```
+{
+  "code": 0,
+  "message": "successful",
+  "data": [
+    {
+      "id": 1,
+      "uuid": null,
+      "store_id": null,
+      "name": "小米4",
+      "description": "屌丝神器",
+      "detail": "商品详情",
+      "stock": 100,
+      "price": 1999,
+      "real_price": 999.12,
+      "status": 0,
+      "property": null,
+      "is_deleted": null,
+      "remark": null,
+      "deleted_at": null,
+      "created_at": "2016-12-01T10:41:42.000Z",
+      "updated_at": "2016-12-01T10:41:42.000Z",
+      "category_id": null
+    }
+  ]
+}
+```
+
 ## 查询所有商家
 ```
 GET /api/v1/accounts/:account_id/stores/:store_id/products
