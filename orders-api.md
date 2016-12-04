@@ -81,28 +81,19 @@ POST /api/v1/orders
 参数：
 ```
 {
-    "product": {
-        "uuid": null,
-        "name": "小米5555",
-        "description": "屌丝神器",
-        "detail": "商品详情",
-        "stock": 100,
-        "price": 1999,
-        "real_price": 999.12,
-        "status": 0,
-        "property": null,
-        "remark": null,
-        "details": [
-            {
-                "detail_item_id": 1,
-                "content": "小米"
-            },
-            {
-                "detail_item_id": 2,
-                "content": "5寸"
-            }
-        ]
-    }
+    "order": {
+        "unit_price": "4.5",
+        "amount": "12",
+        "status": "0",
+        "total_price": "",
+        "estimate": "",
+        "remark": ""
+    },
+    "product_id": 1,
+    "buyer_id": 1,
+    "buyer_type": "Customer",
+    "seller_id": 1,
+    "seller_type": "Store"
 }
 ```
 响应：
