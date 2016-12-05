@@ -100,19 +100,13 @@ POST /api/v1/orders
 参数：
 ```
 {
-    "order": {
-        "unit_price": "4.5",
-        "amount": "12",
-        "status": "0",
-        "total_price": "",
-        "estimate": "",
+    "cart": {
+        "amount": "10",
         "remark": ""
     },
     "product_id": 1,
-    "buyer_id": 1,
-    "buyer_type": "Customer",
-    "seller_id": 1,
-    "seller_type": "Store"
+    "owner_id": 1,
+    "owner_type": "Customer"
 }
 ```
 响应：
