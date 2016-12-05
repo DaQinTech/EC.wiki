@@ -1,7 +1,7 @@
-# orders api
-## 查询所有订单
+# carts api
+## 查询指定用户的所有购物车
 ```
-GET /api/v1/orders
+GET /api/v1/carts?owner_type=customer&owner_id=4
 ```
 参数：
 ```
@@ -56,9 +56,9 @@ GET /api/v1/orders
 ```
 
 ***
-## 查询单个订单
+## 查询单个购物车详情
 ```
-GET /api/v1/orders/:id
+GET /api/v1/carts/:id
 ```
 参数：
 ```
@@ -70,23 +70,16 @@ id: account id
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 1,
-    "uuid": null,
-    "product_id": 1,
-    "unit_price": 1999,
-    "amount": 10,
-    "status": 0,
-    "total_price": 19990,
-    "buyer_id": 1,
-    "buyer_type": "Store",
-    "seller_id": 1,
-    "seller_type": "Store",
-    "estimate": 0,
-    "remark": null,
+    "id": 2,
+    "product_id": null,
+    "amount": 100000,
+    "remark": "",
     "is_deleted": null,
     "deleted_at": null,
-    "created_at": "2016-12-01T10:41:42.000Z",
-    "updated_at": "2016-12-01T10:41:42.000Z"
+    "created_at": "2016-12-05T11:02:43.000Z",
+    "updated_at": "2016-12-05T11:11:27.000Z",
+    "owner_id": 4,
+    "owner_type": "Customer"
   }
 }
 ```
