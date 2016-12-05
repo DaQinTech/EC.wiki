@@ -60,7 +60,7 @@ id: account id
 
 ***
 
-## 创建订单
+## 创建购物车
 ```
 POST /api/v1/carts
 ```
@@ -97,7 +97,7 @@ POST /api/v1/carts
 
 ***
 
-## 修改订单
+## 修改购物车
 ```
 PUT /api/v1/cart/:id
 ```
@@ -131,7 +131,7 @@ PUT /api/v1/cart/:id
 
 ***
 
-## 删除订单
+## 删除购物车
 ```
 DELETE /api/v1/orders/:id
 ```
