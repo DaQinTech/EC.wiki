@@ -95,7 +95,7 @@ id: account id
 
 ## 创建订单
 ```
-POST /api/v1/orders
+POST /api/v1/carts
 ```
 参数：
 ```
@@ -111,27 +111,19 @@ POST /api/v1/orders
 ```
 响应：
 ```
-{
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 3,
-    "uuid": null,
-    "product_id": 2,
-    "unit_price": 4.5,
-    "amount": 12,
-    "status": 0,
-    "total_price": null,
-    "buyer_id": 1,
-    "buyer_type": "Store",
-    "seller_id": 4,
-    "seller_type": "Customer",
-    "estimate": null,
+    "id": 2,
+    "product_id": 16,
+    "amount": 10,
     "remark": "",
     "is_deleted": null,
     "deleted_at": null,
-    "created_at": "2016-12-04T04:11:09.000Z",
-    "updated_at": "2016-12-04T04:11:09.000Z"
+    "created_at": "2016-12-05T11:02:43.000Z",
+    "updated_at": "2016-12-05T11:02:43.000Z",
+    "owner_id": 4,
+    "owner_type": "Customer"
   }
 }
 ```
@@ -140,12 +132,12 @@ POST /api/v1/orders
 
 ## 修改订单
 ```
-PUT /api/v1/orders/:id
+PUT /api/v1/cart/:id
 ```
 参数：
 ```
 {
-    "order": {
+    "cart": {
         "amount": "100000"
     }
 }
@@ -156,23 +148,16 @@ PUT /api/v1/orders/:id
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 3,
+    "id": 2,
     "amount": 100000,
-    "uuid": null,
-    "product_id": 2,
-    "unit_price": 4.5,
-    "status": 0,
-    "total_price": null,
-    "buyer_id": 1,
-    "buyer_type": "Store",
-    "seller_id": 4,
-    "seller_type": "Customer",
-    "estimate": null,
+    "product_id": null,
     "remark": "",
     "is_deleted": null,
     "deleted_at": null,
-    "created_at": "2016-12-04T04:11:09.000Z",
-    "updated_at": "2016-12-04T04:29:26.000Z"
+    "created_at": "2016-12-05T11:02:43.000Z",
+    "updated_at": "2016-12-05T11:11:27.000Z",
+    "owner_id": 4,
+    "owner_type": "Customer"
   }
 }
 ```
