@@ -1,7 +1,7 @@
 # collections api
 ## 查询指定用户的所有收藏
 ```
-GET /api/v1/carts?owner_type=customer&owner_id=4
+GET /api/v1/carts?owner_type=Customer&owner_id=4
 ```
 参数：
 ```
