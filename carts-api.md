@@ -99,7 +99,7 @@ POST /api/v1/carts
 
 ## 修改购物车
 ```
-PUT /api/v1/cart/:id
+PUT /api/v1/carts/:id
 ```
 参数：
 ```
@@ -133,7 +133,7 @@ PUT /api/v1/cart/:id
 
 ## 删除购物车
 ```
-DELETE /api/v1/orders/:id
+DELETE /api/v1/carts/:id
 ```
 参数：
 ```
