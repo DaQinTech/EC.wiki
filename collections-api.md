@@ -62,35 +62,33 @@ id: account id
 
 ## 创建订单
 ```
-POST /api/v1/carts
+POST /api/v1/collections
 ```
 参数：
 ```
 {
-    "cart": {
-        "amount": "10",
-        "remark": ""
-    },
-    "product_id": 1,
+    "object_id": 1,
+    "object_type": "Product",
     "owner_id": 1,
     "owner_type": "Customer"
 }
 ```
 响应：
 ```
+{
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 2,
-    "product_id": 16,
-    "amount": 10,
-    "remark": "",
-    "is_deleted": null,
-    "deleted_at": null,
-    "created_at": "2016-12-05T11:02:43.000Z",
-    "updated_at": "2016-12-05T11:02:43.000Z",
+    "id": 1,
+    "object_type": "Product",
+    "object_id": 16,
+    "owner_type": "Customer",
     "owner_id": 4,
-    "owner_type": "Customer"
+    "is_deleted": null,
+    "remark": null,
+    "deleted_at": null,
+    "created_at": "2016-12-06T07:06:36.000Z",
+    "updated_at": "2016-12-06T07:06:36.000Z"
   }
 }
 ```
