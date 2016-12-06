@@ -1,7 +1,7 @@
 # carts api
 ## 查询指定用户的所有购物车
 ```
-GET /api/v1/carts?owner_type=customer&owner_id=4
+GET /api/v1/carts?owner_type=Customer&owner_id=4
 ```
 参数：
 ```
