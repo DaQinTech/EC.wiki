@@ -1,7 +1,7 @@
 # collections api
 ## 查询指定用户的所有收藏
 ```
-GET /api/v1/carts?owner_type=Customer&owner_id=4
+GET /api/v1/collections?owner_type=Customer&owner_id=4
 ```
 参数：
 ```
@@ -14,25 +14,25 @@ GET /api/v1/carts?owner_type=Customer&owner_id=4
   "message": "successful",
   "data": [
     {
-      "id": 2,
-      "product_id": null,
-      "amount": 100000,
-      "remark": "",
-      "is_deleted": null,
-      "deleted_at": null,
-      "created_at": "2016-12-05T11:02:43.000Z",
-      "updated_at": "2016-12-05T11:11:27.000Z",
+      "id": 1,
+      "object_type": "Product",
+      "object_id": 16,
+      "owner_type": "Customer",
       "owner_id": 4,
-      "owner_type": "Customer"
+      "is_deleted": null,
+      "remark": null,
+      "deleted_at": null,
+      "created_at": "2016-12-06T07:06:36.000Z",
+      "updated_at": "2016-12-06T07:06:36.000Z"
     }
   ]
 }
 ```
 
 ***
-## 查询单个购物车详情
+## 查询单个收藏
 ```
-GET /api/v1/carts/:id
+GET /api/v1/collections/:id
 ```
 参数：
 ```
@@ -44,23 +44,23 @@ id: account id
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 2,
-    "product_id": null,
-    "amount": 100000,
-    "remark": "",
-    "is_deleted": null,
-    "deleted_at": null,
-    "created_at": "2016-12-05T11:02:43.000Z",
-    "updated_at": "2016-12-05T11:11:27.000Z",
+    "id": 1,
+    "object_type": "Product",
+    "object_id": 16,
+    "owner_type": "Customer",
     "owner_id": 4,
-    "owner_type": "Customer"
+    "is_deleted": null,
+    "remark": null,
+    "deleted_at": null,
+    "created_at": "2016-12-06T07:06:36.000Z",
+    "updated_at": "2016-12-06T07:06:36.000Z"
   }
 }
 ```
 
 ***
 
-## 创建订单
+## 创建收藏
 ```
 POST /api/v1/collections
 ```
@@ -95,7 +95,7 @@ POST /api/v1/collections
 
 ***
 
-## 修改订单
+## 修改收藏（暂不提供）
 ```
 PUT /api/v1/cart/:id
 ```
@@ -129,9 +129,9 @@ PUT /api/v1/cart/:id
 
 ***
 
-## 删除订单
+## 删除收藏
 ```
-DELETE /api/v1/orders/:id
+DELETE /api/v1/collections/:id
 ```
 参数：
 ```
@@ -144,22 +144,15 @@ id: account id
   "message": "successful",
   "data": {
     "id": 1,
-    "name": "小米666",
-    "description": "屌丝神器",
-    "detail": "商品详情",
-    "stock": 100,
-    "price": 1999,
-    "real_price": 999.12,
-    "status": 0,
-    "property": null,
-    "remark": null,
-    "uuid": null,
-    "store_id": null,
+    "object_type": "Product",
+    "object_id": 16,
+    "owner_type": "Customer",
+    "owner_id": 4,
     "is_deleted": null,
+    "remark": null,
     "deleted_at": null,
-    "created_at": "2016-12-01T10:41:42.000Z",
-    "updated_at": "2016-12-03T08:11:27.000Z",
-    "category_id": null
+    "created_at": "2016-12-06T07:06:36.000Z",
+    "updated_at": "2016-12-06T07:06:36.000Z"
   }
 }
 ```
