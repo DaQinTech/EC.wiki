@@ -108,7 +108,14 @@ POST /api/v1/orders
         "estimate": "",
         "remark": ""
     },
-    "product_id": 1,
+    "products": [
+        {
+            "product_id": 1
+        },
+        {
+            "product_id": 2
+        }
+    ],
     "buyer_id": 1,
     "buyer_type": "Customer",
     "seller_id": 1,
