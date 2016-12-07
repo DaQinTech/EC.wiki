@@ -78,19 +78,23 @@ POST /api/v1/carts
 ```
 响应：
 ```
+{
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 2,
-    "product_id": 16,
-    "amount": 10,
-    "remark": "",
-    "is_deleted": null,
-    "deleted_at": null,
-    "created_at": "2016-12-05T11:02:43.000Z",
-    "updated_at": "2016-12-05T11:02:43.000Z",
-    "owner_id": 4,
-    "owner_type": "Customer"
+    "cart": {
+      "id": 10,
+      "product_id": 16,
+      "amount": 10,
+      "remark": "",
+      "is_deleted": null,
+      "deleted_at": null,
+      "created_at": "2016-12-07T01:48:19.000Z",
+      "updated_at": "2016-12-07T01:48:19.000Z",
+      "owner_id": 4,
+      "owner_type": "Customer"
+    },
+    "cart_item_amount": 1
   }
 }
 ```
