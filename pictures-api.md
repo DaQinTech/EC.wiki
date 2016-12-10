@@ -104,6 +104,7 @@ POST /api/v1/pictures
         "name": "xxx",
         "url": "xxx"
     },
+    "category": 1,
     "owner_id": 1,
     "owner_type": "Product"
 }
