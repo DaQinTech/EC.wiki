@@ -2,7 +2,7 @@
 
 ## 按照分类查询商品信息
 ```
-GET /api/v1/accounts/:account_id/stores/:store_id/products?category=all&limit=10
+GET /api/v1/accounts/:account_id/stores/:store_id/products?search=水果
 ```
 参数：
 ```
