@@ -102,9 +102,9 @@ POST /api/v1/pictures
 {
     "picture": {
         "name": "xxx",
-        "url": "xxx"
+        "url": "xxx",
+        "category": 1,
     },
-    "category": 1,
     "owner_id": 1,
     "owner_type": "Product"
 }
