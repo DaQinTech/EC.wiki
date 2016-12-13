@@ -101,14 +101,12 @@ POST /api/v1/orders
 ```
 {
     "order": {
-        "status": 1,
         "total_price": 12.4,
         "pay_away": 1,
         "consignee_name": "",
         "consignee_phone": "",
         "consignee_address": "",
-        "estimate": "",
-        "remark": ""
+        "estimate": ""
     },
     "buyer_id": 1,
     "buyer_type": "Customer",
