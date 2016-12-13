@@ -102,7 +102,6 @@ POST /api/v1/orders
 {
     "order": {
         "total_price": 12.4,
-        "pay_away": 1,
         "consignee_name": "",
         "consignee_phone": "",
         "consignee_address": "",
@@ -130,23 +129,24 @@ POST /api/v1/orders
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 3,
-    "uuid": null,
-    "product_id": 2,
-    "unit_price": 4.5,
-    "amount": 12,
-    "status": 0,
-    "total_price": null,
-    "buyer_id": 1,
-    "buyer_type": "Store",
-    "seller_id": 4,
-    "seller_type": "Customer",
+    "id": 10,
+    "order_number": "b8e9b8e0-a37f-0134-b13b-00163e10eb0a",
+    "status": 1,
+    "total_price": 12.4,
+    "buyer_id": 6,
+    "buyer_type": "Customer",
     "estimate": null,
     "remark": "",
     "is_deleted": null,
     "deleted_at": null,
-    "created_at": "2016-12-04T04:11:09.000Z",
-    "updated_at": "2016-12-04T04:11:09.000Z"
+    "created_at": "2016-12-13T16:32:54.000Z",
+    "updated_at": "2016-12-13T16:32:54.000Z",
+    "pay_away": 1,
+    "time_start": "2016-12-14T00:32:54.000Z",
+    "time_expire": "2016-12-14T00:32:54.000Z",
+    "consignee_name": "zw",
+    "consignee_phone": "111",
+    "consignee_address": "shanxi"
   }
 }
 ```
