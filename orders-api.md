@@ -101,25 +101,29 @@ POST /api/v1/orders
 ```
 {
     "order": {
-        "unit_price": "4.5",
-        "amount": "12",
-        "status": "0",
-        "total_price": "",
+        "status": 1,
+        "total_price": 12.4,
+        "pay_away": 1,
+        "consignee_name": "",
+        "consignee_phone": "",
+        "consignee_address": "",
         "estimate": "",
         "remark": ""
     },
-    "products": [
-        {
-            "product_id": 1
-        },
-        {
-            "product_id": 2
-        }
-    ],
     "buyer_id": 1,
     "buyer_type": "Customer",
-    "seller_id": 1,
-    "seller_type": "Store"
+    "details": [
+        {
+            "product_id": 1,
+            "quantity": 22,
+            "price": 10
+        },
+        {
+            "product_id": 2,
+            "quantity": 33,
+            "price": 10
+        }
+    ]
 }
 ```
 响应：
