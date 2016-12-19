@@ -1,13 +1,40 @@
-## 登录
+# accounts api
+## 查询所有账户
 ```
-POST   /api/v1/login
+GET /api/v1/accounts
 ```
 参数：
 ```
+无
+```
+响应：
+```
 {
-    "username": "phone_number",
-    "password": "xxxx"
+    "code": 0,
+    "message": "successful",
+    "data": [
+        {
+            "id": 1,
+            "uuid": "123",
+            "mobile_number": "18161803190",
+            "email": "719048757@qq.com",
+            "created_at": "2016-11-29T07:53:32.000Z",
+            "updated_at": "2016-11-29T09:14:26.000Z",
+            "authentication_token": "kWjTYg/DKr3mJp+6/ucQHnMa8qcMVbU55Q2UuM8UYiyrO4QCookE+gsYHAciux6J9fNrogZQowzF2gGmF5ucEw==",
+            "password_digest": "$2a$10$ZVZttsG0cmbc.GpYAzVOEu5gNjDpSORhcbNkLHrgsx9c.MFx5R1nK"
+        }
+    ]
 }
+```
+
+***
+## 查询单个账户
+```
+GET /api/v1/accounts/:id
+```
+参数：
+```
+id: account id
 ```
 响应：
 ```
@@ -18,25 +45,35 @@ POST   /api/v1/login
     "account": {
       "id": 1,
       "mobile_number": "18161803190",
-      "authentication_token": "8Vs3g2j8lp5dSGqFz1OlxT35vPpzj//VDJuL+moMAv8KPgC2Tr73DBtR7mbRpAKNYVwYGeZv/qoz1uz88Ni8jw=="
+      "authentication_token": "/j73wQ4tan0JJmrCzl7yOWRzUANqL2iWea2WQ+nl4oF+1rqETV//RYVTX0yAUedyrFuroSgLfrGEu1hOiAs64g=="
     },
     "customer": {
       "id": 5,
       "account_id": 1,
-      "wechat_id": "1",
       "mobile_number": "18161803190",
-      "nick_name": "bluesky",
-      "heard_url": null,
       "real_name": "大卫",
       "gender": "男",
       "age": 20,
       "address": "西安",
-      "is_wechat_focus": true,
       "level": 0,
       "integral": 0,
       "remark": "备注",
       "created_at": "2016-12-03T06:59:20.000Z",
-      "updated_at": "2016-12-03T06:59:20.000Z"
+      "updated_at": "2016-12-03T06:59:20.000Z",
+      "access_token": null,
+      "expires_in": null,
+      "refresh_token": null,
+      "openid": null,
+      "scope": null,
+      "unionid": null,
+      "nickname": null,
+      "sex": null,
+      "province": null,
+      "city": null,
+      "country": null,
+      "headimgurl": null,
+      "privilege": null,
+      "language": null
     },
     "store": {
       "id": 3,
@@ -56,9 +93,75 @@ POST   /api/v1/login
 
 ***
 
-## 登出
+## 创建账户
 ```
-POST   /api/v1/logout
+POST /api/v1/accounts
+```
+参数：
+```
+{
+    "type": "customer",
+    "mobile_number": "18112345678",
+    "email": "xxx",
+    "password": "xxxx"
+}
+```
+响应：
+```
+{
+    "code": 0,
+    "message": "success",
+    "data": {
+        "id": 1,
+        "uuid": "uuid",
+        "type": "",
+        "mobile_number": "18112345678",
+        "email": "xxx",
+        "level": "1",
+        "created_at": "",
+        "updated_at": ""
+    }
+}
+```
+
+***
+
+## 修改账户
+```
+PUT /api/v1/accounts/:id
+```
+参数：
+```
+{
+    "type": "customer",
+    "mobile_number": "18112345678",
+    "email": "xxx",
+    "password": "xxxx"
+}
+```
+响应：
+```
+{
+    "code": 0,
+    "message": "success",
+    "data": {
+        "id": 1,
+        "uuid": "uuid",
+        "type": "",
+        "mobile_number": "18112345678",
+        "email": "xxx",
+        "level": "1",
+        "created_at": "",
+        "updated_at": ""
+    }
+}
+```
+
+***
+
+## 删除账户
+```
+DELETE /api/v1/accounts/:id
 ```
 参数：
 ```
@@ -68,15 +171,8 @@ id: account id
 ```
 {
     "code": 0,
-    "message": "successful"
+    "message": "success"
 }
 ```
 
 ***
-
-# 微信网页授权登录流程
-## 整理流程描述
-* 引导用户点击网页登录授权页面（https://open.weixin.qq.com/connect/oauth2/authorize?appid=APPID&redirect_uri=REDIRECT_URI&response_type=code&scope=SCOPE&state=STATE#wechat_redirect） 
-* 用户授权成功，获取微信用户信息（openid等），生成本系统c,customer信息。    
-* 后端重定向到商场首页并携带account_id参数。  
-* 前端如果解析到有account_id参数，则说明是网页授权登录，需要在调用查询account详情接口再获取用户的本系统信息。  
