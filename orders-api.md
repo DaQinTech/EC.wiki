@@ -1,7 +1,7 @@
 # orders api
-## 查询所有订单
+## 指定买家的所有订单
 ```
-GET /api/v1/orders
+GET /api/v1/orders?buyer_type=x&buyer_id=x
 ```
 参数：
 ```
