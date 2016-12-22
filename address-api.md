@@ -93,34 +93,19 @@ id: account id
 
 ***
 
-## 创建订单
+## 创建指定用户的收货地址
 ```
-POST /api/v1/orders
+POST /api/v1/addresses
 ```
 参数：
 ```
 {
-    "order": {
-        "total_price": 12.4,
-        "consignee_name": "",
-        "consignee_phone": "",
-        "consignee_address": "",
-        "estimate": ""
+    "address": {
+        "mobile_number": "11",
+        "detailed_address": "",
+        "is_default": true
     },
-    "buyer_id": 1,
-    "buyer_type": "Customer",
-    "details": [
-        {
-            "product_id": 1,
-            "quantity": 22,
-            "price": 10
-        },
-        {
-            "product_id": 2,
-            "quantity": 33,
-            "price": 10
-        }
-    ]
+    "customer_id": 1
 }
 ```
 响应：
