@@ -11,10 +11,12 @@ POST /api/v1/distributions
         "owner_type": "Customer",
         "owner_id": "6",
         "parent_id": "3"
-    }
+    },
+    "store_id": "1"
 }
 
 parent_id:当有父级分销者是为customer id值，否则传""
+store_id: 分销的商家id
 ```
 响应：
 ```
