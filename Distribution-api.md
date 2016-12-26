@@ -1,16 +1,14 @@
-# accounts api
+# distributions api
 
 ## 创建账户
 ```
-POST /api/v1/accounts
+POST /api/v1/distributions 
 ```
 参数：
 ```
 {
-    "type": "customer",
-    "mobile_number": "18112345678",
-    "email": "xxx",
-    "password": "xxxx"
+    "customer_id": "6",
+    "parent_id": "3"
 }
 ```
 响应：
