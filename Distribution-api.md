@@ -7,9 +7,11 @@ POST /api/v1/distributions
 参数：
 ```
 {
-    "owner_type": "Customer",
-    "owner_id": "6",
-    "parent_id": "3"
+    "distribution": {
+        "owner_type": "Customer",
+        "owner_id": "6",
+        "parent_id": "3"
+    }
 }
 
 parent_id:当有父级分销者是为customer id值，否则传""
