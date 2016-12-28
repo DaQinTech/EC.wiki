@@ -36,4 +36,28 @@ store_id: 分销的商家id
 }
 ```
 
-***
+## 查询指定分销用户的账户余额
+```
+GET /api/v1/distributions/commission?customer_id=1 
+```
+参数：
+```
+customer_id: 查询分销者customer id
+```
+响应：
+```
+{
+    "code": 0,
+    "message": "success",
+    "data": {
+        "id": 1,
+        "uuid": "uuid",
+        "type": "",
+        "mobile_number": "18112345678",
+        "email": "xxx",
+        "level": "1",
+        "created_at": "",
+        "updated_at": ""
+    }
+}
+```
