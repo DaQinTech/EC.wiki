@@ -17,6 +17,9 @@ POST /api/v1/distributions
 }
 
 store_id: 分销的商家id
+备注：创建商家的一级分销商时，
+"parent_id": "store_id",
+"parent_type": "Store"
 ```
 响应：
 ```
