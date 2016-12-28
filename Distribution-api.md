@@ -1,6 +1,6 @@
 # distributions api
 
-## 创建账户
+## 创建分销关系
 ```
 POST /api/v1/distributions 
 ```
