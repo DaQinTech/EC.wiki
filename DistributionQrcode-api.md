@@ -6,7 +6,7 @@ POST /api/v1/distribution_qrcode
 参数：
 ```
 {
-    "product_id": 41
+    "parent_customer_id": 41
 }
 ```
 响应：
