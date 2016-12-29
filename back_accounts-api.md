@@ -63,9 +63,10 @@ POST /api/v1/back_accounts
 参数：
 ```
 {
-    "address": {
-        "mobile_number": "11",
-        "detailed_address": "",
+    "back_account": {
+        "name": "xxx",
+        "card_number": "123456",
+        "bank": "中国银行",
         "is_default": true
     },
     "customer_id": 1
@@ -142,4 +143,3 @@ id: account id
 ```
 
 ***
-
