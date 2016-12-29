@@ -1,7 +1,7 @@
-# address api
-## 查询指定买家的所有收货地址
+# back_accounts api
+## 查询指定买家的所有银行账号信息
 ```
-GET /api/v1/addresses?customer_id=x
+GET /api/v1/back_accounts?customer_id=x
 ```
 参数：
 ```
@@ -28,9 +28,9 @@ GET /api/v1/addresses?customer_id=x
 ```
 
 ***
-## 查询单个收货地址
+## 查询单个银行账号信息
 ```
-GET /api/v1/addresses/:id
+GET /api/v1/back_accounts/:id
 ```
 参数：
 ```
@@ -56,9 +56,9 @@ id: account id
 
 ***
 
-## 创建指定用户的收货地址
+## 创建指定用户的银行账号信息
 ```
-POST /api/v1/addresses
+POST /api/v1/back_accounts
 ```
 参数：
 ```
@@ -91,9 +91,9 @@ POST /api/v1/addresses
 
 ***
 
-## 修改收货地址
+## 修改银行账号信息
 ```
-PUT /api/v1/addresses/:id
+PUT /api/v1/back_accounts/:id
 ```
 参数：
 ```
@@ -125,9 +125,9 @@ PUT /api/v1/addresses/:id
 
 ***
 
-## 删除收货地址
+## 删除银行账号信息
 ```
-DELETE /api/v1/addresses/:id
+DELETE /api/v1/back_accounts/:id
 ```
 参数：
 ```
