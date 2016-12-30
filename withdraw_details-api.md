@@ -15,13 +15,25 @@ GET /api/v1/withdraw_details?customer_id=x
   "data": [
     {
       "id": 1,
-      "customer_id": 22,
-      "mobile_number": "22",
-      "detailed_address": "",
-      "is_default": true,
+      "customer_id": 1,
+      "store_id": 1,
+      "sum": 1,
+      "operate_time": null,
+      "status": null,
       "remark": null,
-      "created_at": "2016-12-22T18:03:05.000Z",
-      "updated_at": "2016-12-22T18:05:20.000Z"
+      "created_at": "2016-12-30T10:50:36.000+08:00",
+      "updated_at": "2016-12-30T10:50:36.000+08:00"
+    },
+    {
+      "id": 2,
+      "customer_id": 1,
+      "store_id": 1,
+      "sum": 1,
+      "operate_time": "2016-12-30T10:56:11.000+08:00",
+      "status": 0,
+      "remark": null,
+      "created_at": "2016-12-30T10:56:11.000+08:00",
+      "updated_at": "2016-12-30T10:56:11.000+08:00"
     }
   ]
 }
@@ -43,13 +55,14 @@ id: account id
   "message": "successful",
   "data": {
     "id": 1,
-    "customer_id": 22,
-    "mobile_number": "22",
-    "detailed_address": "",
-    "is_default": true,
+    "customer_id": 1,
+    "store_id": 1,
+    "sum": 1,
+    "operate_time": null,
+    "status": null,
     "remark": null,
-    "created_at": "2016-12-22T18:03:05.000Z",
-    "updated_at": "2016-12-22T18:05:20.000Z"
+    "created_at": "2016-12-30T10:50:36.000+08:00",
+    "updated_at": "2016-12-30T10:50:36.000+08:00"
   }
 }
 ```
@@ -63,13 +76,11 @@ POST /api/v1/withdraw_details
 参数：
 ```
 {
-    "back_account": {
-        "name": "xxx",
-        "card_number": "123456",
-        "bank": "中国银行",
-        "is_default": true
+    "withdraw_detail": {
+        "sum": "xxx"
     },
-    "customer_id": 1
+    "customer_id": 1,
+    "store_id": 1
 }
 ```
 响应：
@@ -78,14 +89,15 @@ POST /api/v1/withdraw_details
   "code": 0,
   "message": "successful",
   "data": {
-    "id": 1,
-    "customer_id": 22,
-    "mobile_number": "11",
-    "detailed_address": "",
-    "is_default": true,
+    "id": 2,
+    "customer_id": 1,
+    "store_id": 1,
+    "sum": 1,
+    "operate_time": "2016-12-30T10:56:11.000+08:00",
+    "status": 0,
     "remark": null,
-    "created_at": "2016-12-22T18:03:05.000Z",
-    "updated_at": "2016-12-22T18:03:05.000Z"
+    "created_at": "2016-12-30T10:56:11.000+08:00",
+    "updated_at": "2016-12-30T10:56:11.000+08:00"
   }
 }
 ```
