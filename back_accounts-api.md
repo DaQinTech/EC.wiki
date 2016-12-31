@@ -1,7 +1,7 @@
 # back_accounts api
 ## 查询指定买家的所有银行账号信息
 ```
-GET /api/v1/back_accounts?customer_id=x
+GET /api/v1/bank_accounts?customer_id=x
 ```
 参数：
 ```
@@ -30,7 +30,7 @@ GET /api/v1/back_accounts?customer_id=x
 ***
 ## 查询单个银行账号信息
 ```
-GET /api/v1/back_accounts/:id
+GET /api/v1/bank_accounts/:id
 ```
 参数：
 ```
@@ -58,7 +58,7 @@ id: account id
 
 ## 创建指定用户的银行账号信息
 ```
-POST /api/v1/back_accounts
+POST /api/v1/bank_accounts
 ```
 参数：
 ```
@@ -94,7 +94,7 @@ POST /api/v1/back_accounts
 
 ## 修改银行账号信息
 ```
-PUT /api/v1/back_accounts/:id
+PUT /api/v1/bank_accounts/:id
 ```
 参数：
 ```
@@ -128,7 +128,7 @@ PUT /api/v1/back_accounts/:id
 
 ## 删除银行账号信息
 ```
-DELETE /api/v1/back_accounts/:id
+DELETE /api/v1/bank_accounts/:id
 ```
 参数：
 ```
