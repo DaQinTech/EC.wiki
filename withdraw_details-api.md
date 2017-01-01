@@ -1,7 +1,8 @@
 # withdraw_details api
 ## 查询指定买家的所有体现记录
+备注： 默认倒叙排列
 ```
-GET /api/v1/withdraw_details?customer_id=x
+GET /api/v1/withdraw_details?customer_id=x&limit=10
 ```
 参数：
 ```
