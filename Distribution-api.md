@@ -53,11 +53,13 @@ customer_id: 查询分销者customer id
 响应：
 ```
 {
-  "code": 0,
-  "message": "successful",
-  "data": {
-    "commission": 0
-  }
+    "code": 0,
+    "message": "successful",
+    "data": {
+        "commission": 0,
+        "usable_commission": 0,
+        "descendants": 1
+    }
 }
 ```
 
